@@ -1,3 +1,4 @@
+package jobsheet12;
 import java.util.Scanner;
 
 public class Kafe27 {
