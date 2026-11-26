@@ -1,5 +1,5 @@
 import java.util.Scanner;
-    public class HitungBalokNoAbsen {
+    public class HitungBalok27 {
     static int hitungLuas(int pjg, int lb) {
         int Luas = pjg * lb;
         return Luas;
@@ -25,4 +25,4 @@ import java.util.Scanner;
         input.close();
 
     }
-}
+    }
